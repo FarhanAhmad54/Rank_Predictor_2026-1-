@@ -1,0 +1,15 @@
+{
+  "_lastUpdated": "2025-12-20T14:17:13.528Z",
+  "cutoffs": {
+    "year": 2025,
+    "source": "JOSAA",
+    "extractedAt": "2025-12-20T14:17:07.955Z",
+    "institutes": [
+      {
+        "title": "Opening and Closing Ranks",
+        "link": "https://josaa.nic.in/or-cr/"
+      }
+    ],
+    "lastRound": null
+  }
+}

@@ -1,0 +1,719 @@
+{
+    "jeeMain": {
+        "years": {
+            "2025": {
+                "sessions": {
+                    "january": {
+                        "registrations": 1350000,
+                        "appeared": 1280000,
+                        "examDates": "January 22-31, 2025"
+                    },
+                    "april": {
+                        "registrations": 1420000,
+                        "appeared": 1350000,
+                        "examDates": "April 1-15, 2025"
+                    }
+                },
+                "totalRegistrations": 1580000,
+                "candidatesAppeared": 1510000,
+                "qualifiedForAdvanced": 265000,
+                "maxMarks": 300,
+                "maxPercentile": 100,
+                "cutoffsForAdvanced": {
+                    "general": {
+                        "percentile": 93.5
+                    },
+                    "ews": {
+                        "percentile": 81.8
+                    },
+                    "obc": {
+                        "percentile": 80.2
+                    },
+                    "sc": {
+                        "percentile": 61.5
+                    },
+                    "st": {
+                        "percentile": 48.2
+                    },
+                    "pwdGeneral": {
+                        "percentile": 0.01
+                    }
+                },
+                "categoryWiseRegistrations": {
+                    "general": 445000,
+                    "ews": 165000,
+                    "obc": 530000,
+                    "sc": 130000,
+                    "st": 45000
+                },
+                "percentileToRank": [
+                    {
+                        "percentile": 100,
+                        "rank": 1,
+                        "approxScore": 300
+                    },
+                    {
+                        "percentile": 99.99,
+                        "rank": 95,
+                        "approxScore": 297
+                    },
+                    {
+                        "percentile": 99.98,
+                        "rank": 230,
+                        "approxScore": 292
+                    },
+                    {
+                        "percentile": 99.95,
+                        "rank": 650,
+                        "approxScore": 285
+                    },
+                    {
+                        "percentile": 99.9,
+                        "rank": 1300,
+                        "approxScore": 275
+                    },
+                    {
+                        "percentile": 99.8,
+                        "rank": 2600,
+                        "approxScore": 265
+                    },
+                    {
+                        "percentile": 99.5,
+                        "rank": 6500,
+                        "approxScore": 250
+                    },
+                    {
+                        "percentile": 99,
+                        "rank": 13000,
+                        "approxScore": 235
+                    },
+                    {
+                        "percentile": 98,
+                        "rank": 26000,
+                        "approxScore": 215
+                    },
+                    {
+                        "percentile": 97,
+                        "rank": 39000,
+                        "approxScore": 200
+                    },
+                    {
+                        "percentile": 96,
+                        "rank": 52000,
+                        "approxScore": 190
+                    },
+                    {
+                        "percentile": 95,
+                        "rank": 65000,
+                        "approxScore": 180
+                    },
+                    {
+                        "percentile": 94,
+                        "rank": 78000,
+                        "approxScore": 170
+                    },
+                    {
+                        "percentile": 93.5,
+                        "rank": 91000,
+                        "approxScore": 162
+                    },
+                    {
+                        "percentile": 93,
+                        "rank": 91500,
+                        "approxScore": 160
+                    },
+                    {
+                        "percentile": 92,
+                        "rank": 104000,
+                        "approxScore": 155
+                    },
+                    {
+                        "percentile": 90,
+                        "rank": 130000,
+                        "approxScore": 145
+                    },
+                    {
+                        "percentile": 85,
+                        "rank": 195000,
+                        "approxScore": 125
+                    },
+                    {
+                        "percentile": 80,
+                        "rank": 260000,
+                        "approxScore": 110
+                    },
+                    {
+                        "percentile": 75,
+                        "rank": 325000,
+                        "approxScore": 97
+                    },
+                    {
+                        "percentile": 70,
+                        "rank": 390000,
+                        "approxScore": 86
+                    },
+                    {
+                        "percentile": 60,
+                        "rank": 520000,
+                        "approxScore": 68
+                    },
+                    {
+                        "percentile": 50,
+                        "rank": 650000,
+                        "approxScore": 55
+                    },
+                    {
+                        "percentile": 40,
+                        "rank": 780000,
+                        "approxScore": 45
+                    },
+                    {
+                        "percentile": 30,
+                        "rank": 910000,
+                        "approxScore": 35
+                    },
+                    {
+                        "percentile": 20,
+                        "rank": 1040000,
+                        "approxScore": 25
+                    },
+                    {
+                        "percentile": 10,
+                        "rank": 1170000,
+                        "approxScore": 15
+                    }
+                ]
+            },
+            "2024": {
+                "sessions": {
+                    "january": {
+                        "registrations": 1230000,
+                        "appeared": 1165000,
+                        "examDates": "January 24 - February 1, 2024"
+                    },
+                    "april": {
+                        "registrations": 1300000,
+                        "appeared": 1235000,
+                        "examDates": "April 4-9, 2024"
+                    }
+                },
+                "totalRegistrations": 1476557,
+                "candidatesAppeared": 1415110,
+                "qualifiedForAdvanced": 250284,
+                "maxMarks": 300,
+                "maxPercentile": 100,
+                "cutoffsForAdvanced": {
+                    "general": {
+                        "percentile": 93.2362181
+                    },
+                    "ews": {
+                        "percentile": 81.3266412
+                    },
+                    "obc": {
+                        "percentile": 79.6757881
+                    },
+                    "sc": {
+                        "percentile": 60.0923182
+                    },
+                    "st": {
+                        "percentile": 46.6975840
+                    },
+                    "pwdGeneral": {
+                        "percentile": 0.0018700
+                    }
+                },
+                "categoryWiseRegistrations": {
+                    "general": 416086,
+                    "ews": 154840,
+                    "obc": 498179,
+                    "sc": 121394,
+                    "st": 41375
+                },
+                "genderDistribution": {
+                    "malePercent": 67,
+                    "femalePercent": 33,
+                    "otherCount": 19
+                },
+                "topStates": [
+                    "Maharashtra",
+                    "Andhra Pradesh",
+                    "Telangana",
+                    "Uttar Pradesh",
+                    "Rajasthan"
+                ],
+                "percentileToRank": [
+                    {
+                        "percentile": 100,
+                        "rank": 1,
+                        "approxScore": 300
+                    },
+                    {
+                        "percentile": 99.99,
+                        "rank": 100,
+                        "approxScore": 295
+                    },
+                    {
+                        "percentile": 99.98,
+                        "rank": 250,
+                        "approxScore": 290
+                    },
+                    {
+                        "percentile": 99.95,
+                        "rank": 700,
+                        "approxScore": 280
+                    },
+                    {
+                        "percentile": 99.9,
+                        "rank": 1400,
+                        "approxScore": 270
+                    },
+                    {
+                        "percentile": 99.8,
+                        "rank": 2800,
+                        "approxScore": 260
+                    },
+                    {
+                        "percentile": 99.5,
+                        "rank": 7000,
+                        "approxScore": 245
+                    },
+                    {
+                        "percentile": 99,
+                        "rank": 14000,
+                        "approxScore": 230
+                    },
+                    {
+                        "percentile": 98,
+                        "rank": 28000,
+                        "approxScore": 210
+                    },
+                    {
+                        "percentile": 97,
+                        "rank": 42000,
+                        "approxScore": 195
+                    },
+                    {
+                        "percentile": 96,
+                        "rank": 56000,
+                        "approxScore": 185
+                    },
+                    {
+                        "percentile": 95,
+                        "rank": 70000,
+                        "approxScore": 175
+                    },
+                    {
+                        "percentile": 94,
+                        "rank": 84000,
+                        "approxScore": 165
+                    },
+                    {
+                        "percentile": 93,
+                        "rank": 98000,
+                        "approxScore": 158
+                    },
+                    {
+                        "percentile": 92,
+                        "rank": 112000,
+                        "approxScore": 150
+                    },
+                    {
+                        "percentile": 90,
+                        "rank": 140000,
+                        "approxScore": 140
+                    },
+                    {
+                        "percentile": 85,
+                        "rank": 210000,
+                        "approxScore": 120
+                    },
+                    {
+                        "percentile": 80,
+                        "rank": 280000,
+                        "approxScore": 105
+                    },
+                    {
+                        "percentile": 75,
+                        "rank": 350000,
+                        "approxScore": 92
+                    },
+                    {
+                        "percentile": 70,
+                        "rank": 420000,
+                        "approxScore": 82
+                    },
+                    {
+                        "percentile": 60,
+                        "rank": 560000,
+                        "approxScore": 65
+                    },
+                    {
+                        "percentile": 50,
+                        "rank": 700000,
+                        "approxScore": 52
+                    },
+                    {
+                        "percentile": 40,
+                        "rank": 840000,
+                        "approxScore": 42
+                    },
+                    {
+                        "percentile": 30,
+                        "rank": 980000,
+                        "approxScore": 32
+                    },
+                    {
+                        "percentile": 20,
+                        "rank": 1120000,
+                        "approxScore": 22
+                    },
+                    {
+                        "percentile": 10,
+                        "rank": 1260000,
+                        "approxScore": 12
+                    }
+                ]
+            },
+            "2023": {
+                "totalRegistrations": 1200000,
+                "candidatesAppeared": 1100000,
+                "qualifiedForAdvanced": 250000,
+                "cutoffsForAdvanced": {
+                    "general": {
+                        "percentile": 90.7788732
+                    },
+                    "obc": {
+                        "percentile": 75.6229412
+                    },
+                    "sc": {
+                        "percentile": 54.0128155
+                    },
+                    "st": {
+                        "percentile": 44.3345172
+                    }
+                }
+            }
+        },
+        "examInfo": {
+            "name": "Joint Entrance Examination (JEE) Main",
+            "conductedBy": "National Testing Agency (NTA)",
+            "mode": "Computer Based Test (CBT)",
+            "duration": "3 hours",
+            "papers": [
+                "Paper 1 (B.E./B.Tech)",
+                "Paper 2A (B.Arch)",
+                "Paper 2B (B.Planning)"
+            ],
+            "subjects": [
+                "Physics",
+                "Chemistry",
+                "Mathematics"
+            ],
+            "totalQuestions": 90,
+            "markingScheme": {
+                "mcqCorrect": 4,
+                "mcqIncorrect": -1,
+                "numericalCorrect": 4,
+                "numericalIncorrect": 0
+            },
+            "sessions": [
+                "January",
+                "April"
+            ],
+            "bestOfBoth": true
+        }
+    },
+    "jeeAdvanced": {
+        "years": {
+            "2025": {
+                "registrations": 210000,
+                "candidatesAppeared": 198000,
+                "qualified": 52000,
+                "totalIITSeats": 18200,
+                "totalIITs": 23,
+                "maxMarks": 360,
+                "studentToSeatRatio": "11:1",
+                "cutoffs": {
+                    "crl": {
+                        "subjectPercent": 6.0,
+                        "aggregatePercent": 21,
+                        "minSubject": 22,
+                        "minAggregate": 76
+                    },
+                    "ews": {
+                        "subjectPercent": 5.4,
+                        "aggregatePercent": 18.9,
+                        "minSubject": 20,
+                        "minAggregate": 68
+                    },
+                    "obc": {
+                        "subjectPercent": 5.4,
+                        "aggregatePercent": 18.9,
+                        "minSubject": 20,
+                        "minAggregate": 68
+                    },
+                    "sc": {
+                        "subjectPercent": 3.0,
+                        "aggregatePercent": 10.5,
+                        "minSubject": 11,
+                        "minAggregate": 38
+                    },
+                    "st": {
+                        "subjectPercent": 3.0,
+                        "aggregatePercent": 10.5,
+                        "minSubject": 11,
+                        "minAggregate": 38
+                    },
+                    "pwd": {
+                        "subjectPercent": 3.0,
+                        "aggregatePercent": 10.5,
+                        "minSubject": 11,
+                        "minAggregate": 38
+                    }
+                },
+                "marksToRank": [
+                    {
+                        "marks": 355,
+                        "rank": 1
+                    },
+                    {
+                        "marks": 345,
+                        "rank": 8
+                    },
+                    {
+                        "marks": 330,
+                        "rank": 40
+                    },
+                    {
+                        "marks": 310,
+                        "rank": 90
+                    },
+                    {
+                        "marks": 290,
+                        "rank": 270
+                    },
+                    {
+                        "marks": 270,
+                        "rank": 550
+                    },
+                    {
+                        "marks": 250,
+                        "rank": 950
+                    },
+                    {
+                        "marks": 230,
+                        "rank": 1700
+                    },
+                    {
+                        "marks": 210,
+                        "rank": 2850
+                    },
+                    {
+                        "marks": 190,
+                        "rank": 4300
+                    },
+                    {
+                        "marks": 170,
+                        "rank": 6200
+                    },
+                    {
+                        "marks": 160,
+                        "rank": 7600
+                    },
+                    {
+                        "marks": 150,
+                        "rank": 9500
+                    },
+                    {
+                        "marks": 140,
+                        "rank": 12000
+                    },
+                    {
+                        "marks": 130,
+                        "rank": 15000
+                    },
+                    {
+                        "marks": 120,
+                        "rank": 18500
+                    },
+                    {
+                        "marks": 110,
+                        "rank": 22500
+                    },
+                    {
+                        "marks": 100,
+                        "rank": 27500
+                    },
+                    {
+                        "marks": 90,
+                        "rank": 34000
+                    },
+                    {
+                        "marks": 80,
+                        "rank": 42000
+                    },
+                    {
+                        "marks": 76,
+                        "rank": 48000
+                    }
+                ]
+            },
+            "2024": {
+                "registrations": 191000,
+                "candidatesAppeared": 180000,
+                "qualified": 48248,
+                "totalIITSeats": 17385,
+                "totalIITs": 23,
+                "maxMarks": 360,
+                "studentToSeatRatio": "11:1",
+                "cutoffs": {
+                    "crl": {
+                        "subjectPercent": 5.83,
+                        "aggregatePercent": 20.56,
+                        "minSubject": 21,
+                        "minAggregate": 74
+                    },
+                    "ews": {
+                        "subjectPercent": 5.25,
+                        "aggregatePercent": 18.50,
+                        "minSubject": 19,
+                        "minAggregate": 67
+                    },
+                    "obc": {
+                        "subjectPercent": 5.25,
+                        "aggregatePercent": 18.50,
+                        "minSubject": 19,
+                        "minAggregate": 67
+                    },
+                    "sc": {
+                        "subjectPercent": 2.92,
+                        "aggregatePercent": 10.28,
+                        "minSubject": 11,
+                        "minAggregate": 37
+                    },
+                    "st": {
+                        "subjectPercent": 2.92,
+                        "aggregatePercent": 10.28,
+                        "minSubject": 11,
+                        "minAggregate": 37
+                    },
+                    "pwd": {
+                        "subjectPercent": 2.92,
+                        "aggregatePercent": 10.28,
+                        "minSubject": 11,
+                        "minAggregate": 37
+                    }
+                },
+                "genderDistribution": {
+                    "malePercent": 65,
+                    "femalePercent": 35
+                },
+                "topStates": [
+                    "Uttar Pradesh",
+                    "Maharashtra",
+                    "Telangana"
+                ],
+                "marksToRank": [
+                    {
+                        "marks": 350,
+                        "rank": 1
+                    },
+                    {
+                        "marks": 340,
+                        "rank": 10
+                    },
+                    {
+                        "marks": 320,
+                        "rank": 50
+                    },
+                    {
+                        "marks": 300,
+                        "rank": 100
+                    },
+                    {
+                        "marks": 280,
+                        "rank": 300
+                    },
+                    {
+                        "marks": 260,
+                        "rank": 600
+                    },
+                    {
+                        "marks": 240,
+                        "rank": 1000
+                    },
+                    {
+                        "marks": 220,
+                        "rank": 1800
+                    },
+                    {
+                        "marks": 200,
+                        "rank": 3000
+                    },
+                    {
+                        "marks": 180,
+                        "rank": 4500
+                    },
+                    {
+                        "marks": 160,
+                        "rank": 6500
+                    },
+                    {
+                        "marks": 150,
+                        "rank": 8000
+                    },
+                    {
+                        "marks": 140,
+                        "rank": 10000
+                    },
+                    {
+                        "marks": 130,
+                        "rank": 12500
+                    },
+                    {
+                        "marks": 120,
+                        "rank": 15000
+                    },
+                    {
+                        "marks": 110,
+                        "rank": 18000
+                    },
+                    {
+                        "marks": 100,
+                        "rank": 22000
+                    },
+                    {
+                        "marks": 90,
+                        "rank": 27000
+                    },
+                    {
+                        "marks": 80,
+                        "rank": 33000
+                    },
+                    {
+                        "marks": 74,
+                        "rank": 40000
+                    }
+                ]
+            }
+        },
+        "examInfo": {
+            "name": "Joint Entrance Examination (JEE) Advanced",
+            "conductedBy": "IITs (Rotating)",
+            "mode": "Computer Based Test (CBT)",
+            "duration": "3 hours per paper (2 papers)",
+            "subjects": [
+                "Physics",
+                "Chemistry",
+                "Mathematics"
+            ],
+            "questionTypes": [
+                "MCQ Single",
+                "MCQ Multiple",
+                "Numerical",
+                "Matching"
+            ],
+            "eligibility": "Top 2.5 lakh rank holders in JEE Main"
+        }
+    }
+}

@@ -1,0 +1,599 @@
+{
+    "years": {
+        "2025": {
+            "totalRegistrations": 1500000,
+            "candidatesAppeared": 1350000,
+            "totalUniversities": 205,
+            "maxMarks": 800,
+            "examMode": "CBT",
+            "cutoffs": {
+                "general": {
+                    "percentile": 98,
+                    "minMarks": 740
+                },
+                "ews": {
+                    "percentile": 95,
+                    "minMarks": 700
+                },
+                "obc": {
+                    "percentile": 92,
+                    "minMarks": 650
+                },
+                "sc": {
+                    "percentile": 85,
+                    "minMarks": 550
+                },
+                "st": {
+                    "percentile": 80,
+                    "minMarks": 500
+                }
+            },
+            "topSubjects": [
+                "English",
+                "General Test",
+                "Mathematics",
+                "Economics",
+                "Political Science"
+            ],
+            "genderDistribution": {
+                "malePercent": 53,
+                "femalePercent": 47
+            },
+            "marksToRank": [
+                {
+                    "marks": 800,
+                    "rank": 1
+                },
+                {
+                    "marks": 790,
+                    "rank": 50
+                },
+                {
+                    "marks": 780,
+                    "rank": 150
+                },
+                {
+                    "marks": 770,
+                    "rank": 350
+                },
+                {
+                    "marks": 760,
+                    "rank": 600
+                },
+                {
+                    "marks": 750,
+                    "rank": 1000
+                },
+                {
+                    "marks": 740,
+                    "rank": 1800
+                },
+                {
+                    "marks": 730,
+                    "rank": 3000
+                },
+                {
+                    "marks": 720,
+                    "rank": 5000
+                },
+                {
+                    "marks": 710,
+                    "rank": 8000
+                },
+                {
+                    "marks": 700,
+                    "rank": 12000
+                },
+                {
+                    "marks": 680,
+                    "rank": 22000
+                },
+                {
+                    "marks": 660,
+                    "rank": 38000
+                },
+                {
+                    "marks": 640,
+                    "rank": 58000
+                },
+                {
+                    "marks": 620,
+                    "rank": 85000
+                },
+                {
+                    "marks": 600,
+                    "rank": 120000
+                },
+                {
+                    "marks": 580,
+                    "rank": 160000
+                },
+                {
+                    "marks": 560,
+                    "rank": 210000
+                },
+                {
+                    "marks": 540,
+                    "rank": 280000
+                },
+                {
+                    "marks": 520,
+                    "rank": 360000
+                },
+                {
+                    "marks": 500,
+                    "rank": 450000
+                },
+                {
+                    "marks": 480,
+                    "rank": 550000
+                },
+                {
+                    "marks": 460,
+                    "rank": 680000
+                },
+                {
+                    "marks": 440,
+                    "rank": 820000
+                },
+                {
+                    "marks": 400,
+                    "rank": 1000000
+                }
+            ]
+        },
+        "2024": {
+            "totalRegistrations": 1347618,
+            "candidatesAppeared": 1113000,
+            "totalUniversities": 250,
+            "maxMarks": 800,
+            "examMode": "Hybrid",
+            "cutoffs": {
+                "general": {
+                    "percentile": 97,
+                    "minMarks": 720
+                },
+                "ews": {
+                    "percentile": 94,
+                    "minMarks": 680
+                },
+                "obc": {
+                    "percentile": 90,
+                    "minMarks": 620
+                },
+                "sc": {
+                    "percentile": 82,
+                    "minMarks": 520
+                },
+                "st": {
+                    "percentile": 75,
+                    "minMarks": 450
+                }
+            },
+            "topSubjects": [
+                "English",
+                "General Test",
+                "Economics",
+                "Political Science",
+                "History"
+            ],
+            "genderDistribution": {
+                "malePercent": 53,
+                "femalePercent": 47
+            },
+            "marksToRank": [
+                {
+                    "marks": 800,
+                    "rank": 1
+                },
+                {
+                    "marks": 785,
+                    "rank": 100
+                },
+                {
+                    "marks": 770,
+                    "rank": 400
+                },
+                {
+                    "marks": 750,
+                    "rank": 1200
+                },
+                {
+                    "marks": 730,
+                    "rank": 3500
+                },
+                {
+                    "marks": 710,
+                    "rank": 7500
+                },
+                {
+                    "marks": 690,
+                    "rank": 15000
+                },
+                {
+                    "marks": 670,
+                    "rank": 28000
+                },
+                {
+                    "marks": 650,
+                    "rank": 48000
+                },
+                {
+                    "marks": 630,
+                    "rank": 75000
+                },
+                {
+                    "marks": 600,
+                    "rank": 130000
+                },
+                {
+                    "marks": 550,
+                    "rank": 280000
+                },
+                {
+                    "marks": 500,
+                    "rank": 480000
+                },
+                {
+                    "marks": 450,
+                    "rank": 720000
+                },
+                {
+                    "marks": 400,
+                    "rank": 950000
+                }
+            ]
+        }
+    },
+    "universities": [
+        {
+            "id": "du",
+            "name": "Delhi University (DU)",
+            "location": "New Delhi",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/3/38/Delhi_University.svg",
+            "courses": [
+                "BA",
+                "BCom",
+                "BSc",
+                "BBA",
+                "BA LLB"
+            ],
+            "cutoffRank": {
+                "general": 1500,
+                "obc": 3500,
+                "sc": 15000,
+                "st": 25000,
+                "ews": 2500
+            },
+            "cutoffMarks": {
+                "general": 740,
+                "obc": 700,
+                "sc": 580,
+                "st": 520,
+                "ews": 720
+            }
+        },
+        {
+            "id": "jnu",
+            "name": "Jawaharlal Nehru University (JNU)",
+            "location": "New Delhi",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/b/b4/Jawaharlal_Nehru_University_Logo.svg",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "Mass Communication"
+            ],
+            "cutoffRank": {
+                "general": 2000,
+                "obc": 4500,
+                "sc": 18000,
+                "st": 30000,
+                "ews": 3000
+            },
+            "cutoffMarks": {
+                "general": 730,
+                "obc": 680,
+                "sc": 560,
+                "st": 500,
+                "ews": 710
+            }
+        },
+        {
+            "id": "bhu",
+            "name": "Banaras Hindu University (BHU)",
+            "location": "Varanasi, UP",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/Banaras_Hindu_University_logo.svg",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "BFA",
+                "BCA"
+            ],
+            "cutoffRank": {
+                "general": 3000,
+                "obc": 6000,
+                "sc": 22000,
+                "st": 35000,
+                "ews": 4000
+            },
+            "cutoffMarks": {
+                "general": 720,
+                "obc": 660,
+                "sc": 540,
+                "st": 480,
+                "ews": 700
+            }
+        },
+        {
+            "id": "amu",
+            "name": "Aligarh Muslim University (AMU)",
+            "location": "Aligarh, UP",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/c/c2/Aligarh_Muslim_University_logo.svg",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "BBA",
+                "Law"
+            ],
+            "cutoffRank": {
+                "general": 4000,
+                "obc": 8000,
+                "sc": 28000,
+                "st": 42000,
+                "ews": 5500
+            },
+            "cutoffMarks": {
+                "general": 710,
+                "obc": 640,
+                "sc": 520,
+                "st": 460,
+                "ews": 690
+            }
+        },
+        {
+            "id": "jamia",
+            "name": "Jamia Millia Islamia",
+            "location": "New Delhi",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/5/5f/Jamia_Millia_Islamia_Logo.svg",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "BArch",
+                "Mass Communication"
+            ],
+            "cutoffRank": {
+                "general": 5000,
+                "obc": 10000,
+                "sc": 32000,
+                "st": 48000,
+                "ews": 7000
+            },
+            "cutoffMarks": {
+                "general": 700,
+                "obc": 620,
+                "sc": 500,
+                "st": 440,
+                "ews": 680
+            }
+        },
+        {
+            "id": "curaj",
+            "name": "Central University of Rajasthan",
+            "location": "Ajmer, Rajasthan",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/8/81/Central_University_of_Rajasthan_Logo.png",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "BBA"
+            ],
+            "cutoffRank": {
+                "general": 12000,
+                "obc": 25000,
+                "sc": 55000,
+                "st": 80000,
+                "ews": 18000
+            },
+            "cutoffMarks": {
+                "general": 650,
+                "obc": 580,
+                "sc": 450,
+                "st": 380,
+                "ews": 620
+            }
+        },
+        {
+            "id": "cuk",
+            "name": "Central University of Karnataka",
+            "location": "Kalaburagi, Karnataka",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/8/8e/Central_University_of_Karnataka_logo.png",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "MSW"
+            ],
+            "cutoffRank": {
+                "general": 15000,
+                "obc": 32000,
+                "sc": 65000,
+                "st": 95000,
+                "ews": 22000
+            },
+            "cutoffMarks": {
+                "general": 630,
+                "obc": 560,
+                "sc": 430,
+                "st": 360,
+                "ews": 600
+            }
+        },
+        {
+            "id": "uoh",
+            "name": "University of Hyderabad",
+            "location": "Hyderabad, Telangana",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/4/47/University_of_Hyderabad_logo.png",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "Communication"
+            ],
+            "cutoffRank": {
+                "general": 8000,
+                "obc": 16000,
+                "sc": 42000,
+                "st": 65000,
+                "ews": 12000
+            },
+            "cutoffMarks": {
+                "general": 680,
+                "obc": 600,
+                "sc": 480,
+                "st": 420,
+                "ews": 650
+            }
+        },
+        {
+            "id": "sppu",
+            "name": "Savitribai Phule Pune University",
+            "location": "Pune, Maharashtra",
+            "type": "State",
+            "image": "https://upload.wikimedia.org/wikipedia/en/e/e5/Savitribai_Phule_Pune_University_logo.png",
+            "courses": [
+                "BA",
+                "BSc",
+                "BCom",
+                "BBA",
+                "Engineering"
+            ],
+            "cutoffRank": {
+                "general": 18000,
+                "obc": 38000,
+                "sc": 78000,
+                "st": 110000,
+                "ews": 28000
+            },
+            "cutoffMarks": {
+                "general": 620,
+                "obc": 540,
+                "sc": 410,
+                "st": 340,
+                "ews": 580
+            }
+        },
+        {
+            "id": "christ",
+            "name": "Christ University",
+            "location": "Bangalore, Karnataka",
+            "type": "Deemed",
+            "image": "https://upload.wikimedia.org/wikipedia/en/b/b0/Christ_University_logo.svg",
+            "courses": [
+                "BA",
+                "BCom",
+                "BBA",
+                "BSc",
+                "Psychology"
+            ],
+            "cutoffRank": {
+                "general": 10000,
+                "obc": 20000,
+                "sc": 50000,
+                "st": 75000,
+                "ews": 15000
+            },
+            "cutoffMarks": {
+                "general": 660,
+                "obc": 590,
+                "sc": 460,
+                "st": 400,
+                "ews": 630
+            }
+        },
+        {
+            "id": "jiit",
+            "name": "Jaypee Institute of Information Technology",
+            "location": "Noida, UP",
+            "type": "Deemed",
+            "image": "https://upload.wikimedia.org/wikipedia/en/4/42/JIIT_Noida_Logo.png",
+            "courses": [
+                "BTech",
+                "BCA",
+                "BSc"
+            ],
+            "cutoffRank": {
+                "general": 25000,
+                "obc": 50000,
+                "sc": 100000,
+                "st": 140000,
+                "ews": 38000
+            },
+            "cutoffMarks": {
+                "general": 600,
+                "obc": 520,
+                "sc": 380,
+                "st": 320,
+                "ews": 560
+            }
+        },
+        {
+            "id": "lpu",
+            "name": "Lovely Professional University",
+            "location": "Phagwara, Punjab",
+            "type": "Private",
+            "image": "https://upload.wikimedia.org/wikipedia/en/1/1d/Lovely_Professional_University_logo.png",
+            "courses": [
+                "BTech",
+                "BA",
+                "BCom",
+                "BBA",
+                "BCA"
+            ],
+            "cutoffRank": {
+                "general": 80000,
+                "obc": 150000,
+                "sc": 300000,
+                "st": 400000,
+                "ews": 120000
+            },
+            "cutoffMarks": {
+                "general": 500,
+                "obc": 420,
+                "sc": 300,
+                "st": 250,
+                "ews": 460
+            }
+        }
+    ],
+    "examInfo": {
+        "name": "Common University Entrance Test (CUET UG)",
+        "conductedBy": "National Testing Agency (NTA)",
+        "mode": "Computer Based Test (CBT)",
+        "duration": "Varies by subject (45-60 mins each)",
+        "maxSubjects": 5,
+        "languages": 13,
+        "markingScheme": {
+            "correct": 5,
+            "incorrect": -1,
+            "unattempted": 0
+        },
+        "sections": [
+            "Section IA: Languages",
+            "Section IB: Other Languages",
+            "Section II: Domain Subjects",
+            "Section III: General Test"
+        ]
+    }
+}

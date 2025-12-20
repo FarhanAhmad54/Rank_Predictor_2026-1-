@@ -1,0 +1,38 @@
+{
+  "lastUpdate": "2025-12-20T14:17:13.541Z",
+  "lastSuccess": "2025-12-20T14:17:13.536Z",
+  "totalUpdates": 4,
+  "updates": [
+    {
+      "timestamp": "2025-12-20T14:17:06.103Z",
+      "source": "SYSTEM",
+      "status": "started",
+      "message": "Full update cycle started",
+      "dataKeys": null
+    },
+    {
+      "timestamp": "2025-12-20T14:17:13.533Z",
+      "source": "JOSAA",
+      "status": "success",
+      "message": "JoSAA cutoffs data updated",
+      "dataKeys": null
+    },
+    {
+      "timestamp": "2025-12-20T14:17:13.536Z",
+      "source": "MCC",
+      "status": "success",
+      "message": "MCC counseling data updated",
+      "dataKeys": null
+    },
+    {
+      "timestamp": "2025-12-20T14:17:13.541Z",
+      "source": "SYSTEM",
+      "status": "completed",
+      "message": "Update completed in 7437ms",
+      "dataKeys": [
+        "updates",
+        "errors"
+      ]
+    }
+  ]
+}

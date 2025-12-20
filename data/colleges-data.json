@@ -1,0 +1,1033 @@
+{
+    "neetColleges": [
+        {
+            "id": "aiims-delhi",
+            "name": "AIIMS New Delhi",
+            "location": "New Delhi",
+            "type": "Central",
+            "image": "/images/badges/neet/aiims-delhi.png",
+            "seats": 125,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 47,
+                    "ews": 65,
+                    "obc": 120,
+                    "sc": 850,
+                    "st": 2500
+                },
+                "delhi": {
+                    "general": 35,
+                    "ews": 50,
+                    "obc": 95,
+                    "sc": 650,
+                    "st": 1800
+                }
+            },
+            "ranking": "NIRF #1"
+        },
+        {
+            "id": "aiims-jodhpur",
+            "name": "AIIMS Jodhpur",
+            "location": "Jodhpur, Rajasthan",
+            "type": "Central",
+            "image": "/images/badges/neet/aiims-jodhpur.png",
+            "seats": 150,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 374,
+                    "ews": 520,
+                    "obc": 780,
+                    "sc": 3200,
+                    "st": 8500
+                }
+            },
+            "ranking": "NIRF Top 10"
+        },
+        {
+            "id": "jipmer",
+            "name": "JIPMER Puducherry",
+            "location": "Puducherry",
+            "type": "Central",
+            "image": "/images/badges/neet/jipmer.png",
+            "seats": 200,
+            "courses": [
+                "MBBS",
+                "BDS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 350,
+                    "ews": 480,
+                    "obc": 728,
+                    "sc": 4726,
+                    "st": 16383
+                }
+            },
+            "ranking": "NIRF #2"
+        },
+        {
+            "id": "mamc",
+            "name": "Maulana Azad Medical College",
+            "location": "New Delhi",
+            "type": "Government",
+            "image": "/images/badges/neet/mamc.png",
+            "seats": 250,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 145,
+                    "ews": 336,
+                    "obc": 329,
+                    "sc": 2097,
+                    "st": 4268
+                },
+                "delhi": {
+                    "general": 1461,
+                    "ews": 2500,
+                    "obc": 2800,
+                    "sc": 12000,
+                    "st": 22000
+                }
+            },
+            "ranking": "NIRF Top 5"
+        },
+        {
+            "id": "aiims-bhopal",
+            "name": "AIIMS Bhopal",
+            "location": "Bhopal, MP",
+            "type": "Central",
+            "image": "/images/badges/neet/aiims-bhopal.png",
+            "seats": 150,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 510,
+                    "ews": 720,
+                    "obc": 1100,
+                    "sc": 5500,
+                    "st": 12000
+                }
+            },
+            "ranking": "NIRF Top 15"
+        },
+        {
+            "id": "aiims-rishikesh",
+            "name": "AIIMS Rishikesh",
+            "location": "Rishikesh, Uttarakhand",
+            "type": "Central",
+            "image": "/images/badges/neet/aiims-rishikesh.png",
+            "seats": 125,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 731,
+                    "ews": 1050,
+                    "obc": 1450,
+                    "sc": 7200,
+                    "st": 15000
+                }
+            },
+            "ranking": "NIRF Top 20"
+        },
+        {
+            "id": "cmc-vellore",
+            "name": "CMC Vellore",
+            "location": "Vellore, Tamil Nadu",
+            "type": "Private",
+            "image": "/images/badges/neet/cmc-vellore.png",
+            "seats": 100,
+            "courses": [
+                "MBBS",
+                "Allied Health"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 450,
+                    "ews": 650,
+                    "obc": 950,
+                    "sc": 4500,
+                    "st": 10000
+                }
+            },
+            "ranking": "NIRF Top 5"
+        },
+        {
+            "id": "afmc-pune",
+            "name": "Armed Forces Medical College",
+            "location": "Pune, Maharashtra",
+            "type": "Government",
+            "image": "/images/badges/neet/afmc-pune.png",
+            "seats": 150,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 1000,
+                    "ews": 1400,
+                    "obc": 2100,
+                    "sc": 9500,
+                    "st": 18000
+                }
+            },
+            "ranking": "NIRF Top 10"
+        },
+        {
+            "id": "bhu-ims",
+            "name": "IMS BHU Varanasi",
+            "location": "Varanasi, UP",
+            "type": "Central",
+            "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/Banaras_Hindu_University_logo.svg",
+            "seats": 120,
+            "courses": [
+                "MBBS",
+                "BAMS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 2800,
+                    "ews": 4200,
+                    "obc": 5800,
+                    "sc": 22000,
+                    "st": 45000
+                }
+            },
+            "ranking": "NIRF Top 15"
+        },
+        {
+            "id": "kmc-manipal",
+            "name": "Kasturba Medical College, Manipal",
+            "location": "Manipal, Karnataka",
+            "type": "Private",
+            "image": "https://upload.wikimedia.org/wikipedia/en/9/9d/Kasturba_Medical_College_Manipal_logo.png",
+            "seats": 250,
+            "courses": [
+                "MBBS",
+                "BDS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 12000,
+                    "ews": 18000,
+                    "obc": 25000,
+                    "sc": 65000,
+                    "st": 120000
+                }
+            },
+            "ranking": "NIRF Top 10"
+        },
+        {
+            "id": "grant-mumbai",
+            "name": "Grant Medical College Mumbai",
+            "location": "Mumbai, Maharashtra",
+            "type": "Government",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Grant_Medical_College_logo.png",
+            "seats": 200,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 1800,
+                    "ews": 2600,
+                    "obc": 3800,
+                    "sc": 16000,
+                    "st": 32000
+                },
+                "maharashtra": {
+                    "general": 5500,
+                    "ews": 8000,
+                    "obc": 12000,
+                    "sc": 42000,
+                    "st": 85000
+                }
+            },
+            "ranking": "Top State College"
+        },
+        {
+            "id": "gmc-chandigarh",
+            "name": "GMC Chandigarh",
+            "location": "Chandigarh",
+            "type": "Government",
+            "image": "https://upload.wikimedia.org/wikipedia/en/7/7e/Government_Medical_College_and_Hospital%2C_Chandigarh_logo.png",
+            "seats": 150,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 3800,
+                    "ews": 5500,
+                    "obc": 7500,
+                    "sc": 28000,
+                    "st": 55000
+                }
+            },
+            "ranking": "NIRF Top 25"
+        },
+        {
+            "id": "kgmu-lucknow",
+            "name": "KGMU Lucknow",
+            "location": "Lucknow, UP",
+            "type": "Government",
+            "image": "https://upload.wikimedia.org/wikipedia/en/3/37/King_George%27s_Medical_University_logo.png",
+            "seats": 250,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 2200,
+                    "ews": 3200,
+                    "obc": 4500,
+                    "sc": 18000,
+                    "st": 38000
+                },
+                "up": {
+                    "general": 6500,
+                    "ews": 9500,
+                    "obc": 14000,
+                    "sc": 48000,
+                    "st": 95000
+                }
+            },
+            "ranking": "NIRF Top 20"
+        },
+        {
+            "id": "bjmc-ahmedabad",
+            "name": "B.J. Medical College Ahmedabad",
+            "location": "Ahmedabad, Gujarat",
+            "type": "Government",
+            "image": "https://upload.wikimedia.org/wikipedia/en/d/d4/B._J._Medical_College_logo.png",
+            "seats": 250,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 4200,
+                    "ews": 6000,
+                    "obc": 8500,
+                    "sc": 32000,
+                    "st": 65000
+                },
+                "gujarat": {
+                    "general": 3500,
+                    "ews": 5000,
+                    "obc": 7000,
+                    "sc": 28000,
+                    "st": 55000
+                }
+            },
+            "ranking": "Top State College"
+        },
+        {
+            "id": "smc-jaipur",
+            "name": "SMS Medical College Jaipur",
+            "location": "Jaipur, Rajasthan",
+            "type": "Government",
+            "image": "https://upload.wikimedia.org/wikipedia/en/b/b9/SMS_Medical_College_logo.png",
+            "seats": 250,
+            "courses": [
+                "MBBS"
+            ],
+            "cutoff2024": {
+                "aiq": {
+                    "general": 5500,
+                    "ews": 7800,
+                    "obc": 10500,
+                    "sc": 38000,
+                    "st": 75000
+                },
+                "rajasthan": {
+                    "general": 4200,
+                    "ews": 6000,
+                    "obc": 8500,
+                    "sc": 32000,
+                    "st": 68000
+                }
+            },
+            "ranking": "Top State College"
+        }
+    ],
+    "iits": [
+        {
+            "id": "iitb",
+            "name": "IIT Bombay",
+            "location": "Mumbai, Maharashtra",
+            "image": "/images/badges/iit/iit-bombay.png",
+            "seats": 1200,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "ChE",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 118,
+                    "ews": 180,
+                    "obc": 250,
+                    "sc": 850,
+                    "st": 450
+                },
+                "ee": {
+                    "general": 250,
+                    "ews": 380,
+                    "obc": 520,
+                    "sc": 1800,
+                    "st": 950
+                },
+                "me": {
+                    "general": 1200,
+                    "ews": 1800,
+                    "obc": 2500,
+                    "sc": 7500,
+                    "st": 4200
+                }
+            },
+            "ranking": "NIRF #1",
+            "type": "IIT"
+        },
+        {
+            "id": "iitd",
+            "name": "IIT Delhi",
+            "location": "New Delhi",
+            "image": "/images/badges/iit/iit-delhi.png",
+            "seats": 1050,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil",
+                "ChE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 144,
+                    "ews": 220,
+                    "obc": 310,
+                    "sc": 1050,
+                    "st": 580
+                },
+                "ee": {
+                    "general": 320,
+                    "ews": 480,
+                    "obc": 680,
+                    "sc": 2200,
+                    "st": 1200
+                },
+                "me": {
+                    "general": 1500,
+                    "ews": 2200,
+                    "obc": 3000,
+                    "sc": 9000,
+                    "st": 5000
+                }
+            },
+            "ranking": "NIRF #2",
+            "type": "IIT"
+        },
+        {
+            "id": "iitm",
+            "name": "IIT Madras",
+            "location": "Chennai, Tamil Nadu",
+            "image": "/images/badges/iit/iit-madras.png",
+            "seats": 950,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil",
+                "Aerospace"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 180,
+                    "ews": 270,
+                    "obc": 380,
+                    "sc": 1250,
+                    "st": 700
+                },
+                "ee": {
+                    "general": 400,
+                    "ews": 600,
+                    "obc": 850,
+                    "sc": 2800,
+                    "st": 1500
+                },
+                "me": {
+                    "general": 1800,
+                    "ews": 2600,
+                    "obc": 3600,
+                    "sc": 10500,
+                    "st": 5800
+                }
+            },
+            "ranking": "NIRF #3",
+            "type": "IIT"
+        },
+        {
+            "id": "iitk",
+            "name": "IIT Kanpur",
+            "location": "Kanpur, UP",
+            "image": "/images/badges/iit/iit-kanpur.png",
+            "seats": 900,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Aerospace"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 250,
+                    "ews": 380,
+                    "obc": 520,
+                    "sc": 1750,
+                    "st": 950
+                },
+                "ee": {
+                    "general": 550,
+                    "ews": 820,
+                    "obc": 1100,
+                    "sc": 3800,
+                    "st": 2100
+                },
+                "me": {
+                    "general": 2200,
+                    "ews": 3200,
+                    "obc": 4400,
+                    "sc": 13000,
+                    "st": 7200
+                }
+            },
+            "ranking": "NIRF #4",
+            "type": "IIT"
+        },
+        {
+            "id": "iitkgp",
+            "name": "IIT Kharagpur",
+            "location": "Kharagpur, West Bengal",
+            "image": "/images/badges/iit/iit-kharagpur.png",
+            "seats": 1700,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil",
+                "MetE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 280,
+                    "ews": 420,
+                    "obc": 580,
+                    "sc": 1950,
+                    "st": 1080
+                },
+                "ee": {
+                    "general": 620,
+                    "ews": 920,
+                    "obc": 1250,
+                    "sc": 4200,
+                    "st": 2350
+                },
+                "me": {
+                    "general": 2500,
+                    "ews": 3650,
+                    "obc": 5000,
+                    "sc": 14500,
+                    "st": 8000
+                }
+            },
+            "ranking": "NIRF #5",
+            "type": "IIT"
+        },
+        {
+            "id": "iitr",
+            "name": "IIT Roorkee",
+            "location": "Roorkee, Uttarakhand",
+            "image": "/images/badges/iit/iit-roorkee.png",
+            "seats": 1500,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil",
+                "ChE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 380,
+                    "ews": 570,
+                    "obc": 780,
+                    "sc": 2650,
+                    "st": 1450
+                },
+                "ee": {
+                    "general": 850,
+                    "ews": 1250,
+                    "obc": 1700,
+                    "sc": 5700,
+                    "st": 3150
+                },
+                "me": {
+                    "general": 3200,
+                    "ews": 4700,
+                    "obc": 6400,
+                    "sc": 18500,
+                    "st": 10200
+                }
+            },
+            "ranking": "NIRF #6",
+            "type": "IIT"
+        },
+        {
+            "id": "iitg",
+            "name": "IIT Guwahati",
+            "location": "Guwahati, Assam",
+            "image": "/images/badges/iit/iit-guwahati.png",
+            "seats": 900,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil",
+                "ChE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 450,
+                    "ews": 680,
+                    "obc": 920,
+                    "sc": 3100,
+                    "st": 1700
+                },
+                "ee": {
+                    "general": 1000,
+                    "ews": 1480,
+                    "obc": 2000,
+                    "sc": 6700,
+                    "st": 3700
+                },
+                "me": {
+                    "general": 3800,
+                    "ews": 5550,
+                    "obc": 7500,
+                    "sc": 21500,
+                    "st": 11800
+                }
+            },
+            "ranking": "NIRF #7",
+            "type": "IIT"
+        },
+        {
+            "id": "iith",
+            "name": "IIT Hyderabad",
+            "location": "Hyderabad, Telangana",
+            "image": "/images/badges/iit/iit-hyderabad.png",
+            "seats": 600,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 520,
+                    "ews": 780,
+                    "obc": 1050,
+                    "sc": 3550,
+                    "st": 1950
+                },
+                "ee": {
+                    "general": 1150,
+                    "ews": 1700,
+                    "obc": 2300,
+                    "sc": 7700,
+                    "st": 4250
+                },
+                "me": {
+                    "general": 4400,
+                    "ews": 6400,
+                    "obc": 8600,
+                    "sc": 24500,
+                    "st": 13500
+                }
+            },
+            "ranking": "NIRF #8",
+            "type": "IIT"
+        },
+        {
+            "id": "iitbbs",
+            "name": "IIT Bhubaneswar",
+            "location": "Bhubaneswar, Odisha",
+            "image": "https://upload.wikimedia.org/wikipedia/en/6/65/IIT_Bhubaneswar_logo.png",
+            "seats": 450,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 1850,
+                    "ews": 2750,
+                    "obc": 3700,
+                    "sc": 12450,
+                    "st": 6850
+                },
+                "ee": {
+                    "general": 4050,
+                    "ews": 5950,
+                    "obc": 8050,
+                    "sc": 26800,
+                    "st": 14750
+                },
+                "me": {
+                    "general": 6850,
+                    "ews": 10000,
+                    "obc": 13500,
+                    "sc": 38500,
+                    "st": 21200
+                }
+            },
+            "ranking": "NIRF Top 15",
+            "type": "IIT"
+        },
+        {
+            "id": "iitind",
+            "name": "IIT Indore",
+            "location": "Indore, MP",
+            "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/IIT_Indore_logo.svg",
+            "seats": 500,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 1200,
+                    "ews": 1800,
+                    "obc": 2400,
+                    "sc": 8100,
+                    "st": 4450
+                },
+                "ee": {
+                    "general": 2650,
+                    "ews": 3900,
+                    "obc": 5250,
+                    "sc": 17500,
+                    "st": 9650
+                },
+                "me": {
+                    "general": 5200,
+                    "ews": 7600,
+                    "obc": 10250,
+                    "sc": 29200,
+                    "st": 16050
+                }
+            },
+            "ranking": "NIRF Top 15",
+            "type": "IIT"
+        },
+        {
+            "id": "iitgn",
+            "name": "IIT Gandhinagar",
+            "location": "Gandhinagar, Gujarat",
+            "image": "https://upload.wikimedia.org/wikipedia/en/8/83/IIT_Gandhinagar_logo.svg",
+            "seats": 400,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 980,
+                    "ews": 1470,
+                    "obc": 1980,
+                    "sc": 6650,
+                    "st": 3650
+                },
+                "ee": {
+                    "general": 2150,
+                    "ews": 3200,
+                    "obc": 4300,
+                    "sc": 14400,
+                    "st": 7900
+                },
+                "me": {
+                    "general": 4500,
+                    "ews": 6600,
+                    "obc": 8900,
+                    "sc": 25400,
+                    "st": 14000
+                }
+            },
+            "ranking": "NIRF Top 15",
+            "type": "IIT"
+        },
+        {
+            "id": "iitj",
+            "name": "IIT Jodhpur",
+            "location": "Jodhpur, Rajasthan",
+            "image": "https://upload.wikimedia.org/wikipedia/en/e/ef/IIT_Jodhpur_logo.svg",
+            "seats": 450,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 1600,
+                    "ews": 2400,
+                    "obc": 3200,
+                    "sc": 10700,
+                    "st": 5900
+                },
+                "ee": {
+                    "general": 3500,
+                    "ews": 5150,
+                    "obc": 6950,
+                    "sc": 23150,
+                    "st": 12750
+                },
+                "me": {
+                    "general": 6200,
+                    "ews": 9050,
+                    "obc": 12200,
+                    "sc": 34800,
+                    "st": 19150
+                }
+            },
+            "ranking": "NIRF Top 20",
+            "type": "IIT"
+        },
+        {
+            "id": "iitp",
+            "name": "IIT Patna",
+            "location": "Patna, Bihar",
+            "image": "https://upload.wikimedia.org/wikipedia/en/a/a9/IIT_Patna_logo.svg",
+            "seats": 500,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "Civil"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 2050,
+                    "ews": 3050,
+                    "obc": 4100,
+                    "sc": 13750,
+                    "st": 7550
+                },
+                "ee": {
+                    "general": 4500,
+                    "ews": 6600,
+                    "obc": 8900,
+                    "sc": 29600,
+                    "st": 16300
+                },
+                "me": {
+                    "general": 7500,
+                    "ews": 10950,
+                    "obc": 14750,
+                    "sc": 42000,
+                    "st": 23100
+                }
+            },
+            "ranking": "NIRF Top 20",
+            "type": "IIT"
+        },
+        {
+            "id": "iitrpr",
+            "name": "IIT Ropar",
+            "location": "Rupnagar, Punjab",
+            "image": "https://upload.wikimedia.org/wikipedia/en/7/7e/IIT_Ropar_logo.svg",
+            "seats": 430,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 1450,
+                    "ews": 2180,
+                    "obc": 2900,
+                    "sc": 9750,
+                    "st": 5350
+                },
+                "ee": {
+                    "general": 3200,
+                    "ews": 4700,
+                    "obc": 6350,
+                    "sc": 21100,
+                    "st": 11600
+                },
+                "me": {
+                    "general": 5800,
+                    "ews": 8450,
+                    "obc": 11400,
+                    "sc": 32500,
+                    "st": 17900
+                }
+            },
+            "ranking": "NIRF Top 20",
+            "type": "IIT"
+        }
+    ],
+    "nits": [
+        {
+            "id": "nitk",
+            "name": "NIT Karnataka (Surathkal)",
+            "location": "Surathkal, Karnataka",
+            "image": "/images/badges/nit/nit-surathkal.png",
+            "seats": 1100,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "CE",
+                "ECE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 3500,
+                    "ews": 5200,
+                    "obc": 7000,
+                    "sc": 23500,
+                    "st": 13000
+                },
+                "ece": {
+                    "general": 6500,
+                    "ews": 9500,
+                    "obc": 12800,
+                    "sc": 43000,
+                    "st": 23700
+                }
+            },
+            "ranking": "NIRF #1 NIT",
+            "type": "NIT"
+        },
+        {
+            "id": "nitt",
+            "name": "NIT Trichy",
+            "location": "Tiruchirappalli, Tamil Nadu",
+            "image": "/images/badges/nit/nit-trichy.png",
+            "seats": 1000,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "CE",
+                "ECE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 4000,
+                    "ews": 5900,
+                    "obc": 8000,
+                    "sc": 26800,
+                    "st": 14750
+                },
+                "ece": {
+                    "general": 7500,
+                    "ews": 11000,
+                    "obc": 14800,
+                    "sc": 49600,
+                    "st": 27300
+                }
+            },
+            "ranking": "NIRF #2 NIT",
+            "type": "NIT"
+        },
+        {
+            "id": "nitw",
+            "name": "NIT Warangal",
+            "location": "Warangal, Telangana",
+            "image": "/images/badges/nit/nit-warangal.png",
+            "seats": 950,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "CE",
+                "ECE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 3800,
+                    "ews": 5600,
+                    "obc": 7600,
+                    "sc": 25400,
+                    "st": 14000
+                },
+                "ece": {
+                    "general": 7000,
+                    "ews": 10300,
+                    "obc": 13900,
+                    "sc": 46500,
+                    "st": 25600
+                }
+            },
+            "ranking": "NIRF #3 NIT",
+            "type": "NIT"
+        },
+        {
+            "id": "nitr",
+            "name": "NIT Rourkela",
+            "location": "Rourkela, Odisha",
+            "image": "/images/badges/nit/nit-rourkela.png",
+            "seats": 1050,
+            "courses": [
+                "CSE",
+                "EE",
+                "ME",
+                "CE",
+                "ECE"
+            ],
+            "cutoff2024": {
+                "cse": {
+                    "general": 6200,
+                    "ews": 9100,
+                    "obc": 12300,
+                    "sc": 41200,
+                    "st": 22700
+                },
+                "ece": {
+                    "general": 11500,
+                    "ews": 16900,
+                    "obc": 22800,
+                    "sc": 76400,
+                    "st": 42050
+                }
+            },
+            "ranking": "NIRF Top 5 NIT",
+            "type": "NIT"
+        }
+    ]
+}

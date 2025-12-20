@@ -1,0 +1,700 @@
+{
+    "years": {
+        "2025": {
+            "totalRegistrations": 2550000,
+            "candidatesAppeared": 2480000,
+            "qualifiedCandidates": 1420000,
+            "totalSeats": 115000,
+            "maxMarks": 720,
+            "cutoffs": {
+                "general": {
+                    "percentile": 50,
+                    "minMarks": 165,
+                    "maxMarks": 720
+                },
+                "obc": {
+                    "percentile": 40,
+                    "minMarks": 130,
+                    "maxMarks": 164
+                },
+                "sc": {
+                    "percentile": 40,
+                    "minMarks": 130,
+                    "maxMarks": 164
+                },
+                "st": {
+                    "percentile": 40,
+                    "minMarks": 130,
+                    "maxMarks": 164
+                },
+                "ews": {
+                    "percentile": 45,
+                    "minMarks": 148,
+                    "maxMarks": 164
+                },
+                "pwdGeneral": {
+                    "percentile": 45,
+                    "minMarks": 147,
+                    "maxMarks": 164
+                },
+                "pwdReserved": {
+                    "percentile": 40,
+                    "minMarks": 130,
+                    "maxMarks": 148
+                }
+            },
+            "toppers": {
+                "count": 15,
+                "topScore": 720,
+                "topPercentile": 99.9993
+            },
+            "genderDistribution": {
+                "male": 1050000,
+                "female": 1428000,
+                "other": 20
+            },
+            "scoreToRank": [
+                {
+                    "score": 720,
+                    "rank": 1,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 715,
+                    "rank": 45,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 710,
+                    "rank": 140,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 700,
+                    "rank": 480,
+                    "percentile": 99.98
+                },
+                {
+                    "score": 690,
+                    "rank": 1150,
+                    "percentile": 99.95
+                },
+                {
+                    "score": 680,
+                    "rank": 2400,
+                    "percentile": 99.90
+                },
+                {
+                    "score": 670,
+                    "rank": 4300,
+                    "percentile": 99.82
+                },
+                {
+                    "score": 660,
+                    "rank": 7200,
+                    "percentile": 99.71
+                },
+                {
+                    "score": 650,
+                    "rank": 11500,
+                    "percentile": 99.53
+                },
+                {
+                    "score": 640,
+                    "rank": 17500,
+                    "percentile": 99.29
+                },
+                {
+                    "score": 630,
+                    "rank": 25500,
+                    "percentile": 98.97
+                },
+                {
+                    "score": 620,
+                    "rank": 35000,
+                    "percentile": 98.58
+                },
+                {
+                    "score": 610,
+                    "rank": 47000,
+                    "percentile": 98.10
+                },
+                {
+                    "score": 600,
+                    "rank": 62000,
+                    "percentile": 97.50
+                },
+                {
+                    "score": 590,
+                    "rank": 79000,
+                    "percentile": 96.81
+                },
+                {
+                    "score": 580,
+                    "rank": 99000,
+                    "percentile": 96.00
+                },
+                {
+                    "score": 570,
+                    "rank": 123000,
+                    "percentile": 95.03
+                },
+                {
+                    "score": 560,
+                    "rank": 151000,
+                    "percentile": 93.91
+                },
+                {
+                    "score": 550,
+                    "rank": 183000,
+                    "percentile": 92.62
+                },
+                {
+                    "score": 540,
+                    "rank": 218000,
+                    "percentile": 91.21
+                },
+                {
+                    "score": 530,
+                    "rank": 258000,
+                    "percentile": 89.60
+                },
+                {
+                    "score": 520,
+                    "rank": 302000,
+                    "percentile": 87.82
+                },
+                {
+                    "score": 510,
+                    "rank": 352000,
+                    "percentile": 85.80
+                },
+                {
+                    "score": 500,
+                    "rank": 408000,
+                    "percentile": 83.55
+                },
+                {
+                    "score": 480,
+                    "rank": 528000,
+                    "percentile": 78.71
+                },
+                {
+                    "score": 460,
+                    "rank": 668000,
+                    "percentile": 73.06
+                },
+                {
+                    "score": 440,
+                    "rank": 820000,
+                    "percentile": 66.94
+                },
+                {
+                    "score": 420,
+                    "rank": 985000,
+                    "percentile": 60.28
+                },
+                {
+                    "score": 400,
+                    "rank": 1160000,
+                    "percentile": 53.23
+                },
+                {
+                    "score": 380,
+                    "rank": 1340000,
+                    "percentile": 45.97
+                },
+                {
+                    "score": 360,
+                    "rank": 1530000,
+                    "percentile": 38.31
+                },
+                {
+                    "score": 340,
+                    "rank": 1720000,
+                    "percentile": 30.65
+                },
+                {
+                    "score": 320,
+                    "rank": 1920000,
+                    "percentile": 22.58
+                },
+                {
+                    "score": 300,
+                    "rank": 2100000,
+                    "percentile": 15.32
+                },
+                {
+                    "score": 250,
+                    "rank": 2300000,
+                    "percentile": 7.26
+                },
+                {
+                    "score": 200,
+                    "rank": 2420000,
+                    "percentile": 2.42
+                },
+                {
+                    "score": 165,
+                    "rank": 2480000,
+                    "percentile": 0.01
+                }
+            ],
+            "stateQuota": {
+                "UP": {
+                    "seats": 12500,
+                    "generalCutoff": 580,
+                    "obcCutoff": 550,
+                    "scCutoff": 400,
+                    "stCutoff": 350
+                },
+                "MH": {
+                    "seats": 10800,
+                    "generalCutoff": 590,
+                    "obcCutoff": 560,
+                    "scCutoff": 420,
+                    "stCutoff": 370
+                },
+                "RJ": {
+                    "seats": 8500,
+                    "generalCutoff": 575,
+                    "obcCutoff": 545,
+                    "scCutoff": 395,
+                    "stCutoff": 345
+                },
+                "KA": {
+                    "seats": 9200,
+                    "generalCutoff": 600,
+                    "obcCutoff": 570,
+                    "scCutoff": 430,
+                    "stCutoff": 380
+                },
+                "TN": {
+                    "seats": 9800,
+                    "generalCutoff": 595,
+                    "obcCutoff": 565,
+                    "scCutoff": 425,
+                    "stCutoff": 375
+                },
+                "GJ": {
+                    "seats": 7500,
+                    "generalCutoff": 585,
+                    "obcCutoff": 555,
+                    "scCutoff": 410,
+                    "stCutoff": 360
+                },
+                "MP": {
+                    "seats": 7200,
+                    "generalCutoff": 572,
+                    "obcCutoff": 542,
+                    "scCutoff": 392,
+                    "stCutoff": 342
+                },
+                "KL": {
+                    "seats": 4200,
+                    "generalCutoff": 605,
+                    "obcCutoff": 575,
+                    "scCutoff": 435,
+                    "stCutoff": 385
+                },
+                "WB": {
+                    "seats": 6800,
+                    "generalCutoff": 578,
+                    "obcCutoff": 548,
+                    "scCutoff": 398,
+                    "stCutoff": 348
+                },
+                "AP": {
+                    "seats": 6500,
+                    "generalCutoff": 582,
+                    "obcCutoff": 552,
+                    "scCutoff": 402,
+                    "stCutoff": 352
+                },
+                "TS": {
+                    "seats": 5800,
+                    "generalCutoff": 588,
+                    "obcCutoff": 558,
+                    "scCutoff": 408,
+                    "stCutoff": 358
+                },
+                "DL": {
+                    "seats": 2100,
+                    "generalCutoff": 615,
+                    "obcCutoff": 585,
+                    "scCutoff": 445,
+                    "stCutoff": 395
+                }
+            }
+        },
+        "2024": {
+            "totalRegistrations": 2406079,
+            "candidatesAppeared": 2333162,
+            "qualifiedCandidates": 1315853,
+            "totalSeats": 108940,
+            "maxMarks": 720,
+            "cutoffs": {
+                "general": {
+                    "percentile": 50,
+                    "minMarks": 162,
+                    "maxMarks": 720
+                },
+                "obc": {
+                    "percentile": 40,
+                    "minMarks": 127,
+                    "maxMarks": 161
+                },
+                "sc": {
+                    "percentile": 40,
+                    "minMarks": 127,
+                    "maxMarks": 161
+                },
+                "st": {
+                    "percentile": 40,
+                    "minMarks": 127,
+                    "maxMarks": 161
+                },
+                "ews": {
+                    "percentile": 45,
+                    "minMarks": 145,
+                    "maxMarks": 161
+                },
+                "pwdGeneral": {
+                    "percentile": 45,
+                    "minMarks": 144,
+                    "maxMarks": 161
+                },
+                "pwdReserved": {
+                    "percentile": 40,
+                    "minMarks": 127,
+                    "maxMarks": 146
+                }
+            },
+            "toppers": {
+                "count": 17,
+                "topScore": 720,
+                "topPercentile": 99.9992714
+            },
+            "genderDistribution": {
+                "male": 998205,
+                "female": 1334940,
+                "other": 17
+            },
+            "scoreToRank": [
+                {
+                    "score": 720,
+                    "rank": 1,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 715,
+                    "rank": 50,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 710,
+                    "rank": 150,
+                    "percentile": 99.99
+                },
+                {
+                    "score": 700,
+                    "rank": 500,
+                    "percentile": 99.97
+                },
+                {
+                    "score": 690,
+                    "rank": 1200,
+                    "percentile": 99.95
+                },
+                {
+                    "score": 680,
+                    "rank": 2500,
+                    "percentile": 99.89
+                },
+                {
+                    "score": 670,
+                    "rank": 4500,
+                    "percentile": 99.80
+                },
+                {
+                    "score": 660,
+                    "rank": 7500,
+                    "percentile": 99.68
+                },
+                {
+                    "score": 650,
+                    "rank": 12000,
+                    "percentile": 99.48
+                },
+                {
+                    "score": 640,
+                    "rank": 18000,
+                    "percentile": 99.23
+                },
+                {
+                    "score": 630,
+                    "rank": 26000,
+                    "percentile": 98.88
+                },
+                {
+                    "score": 620,
+                    "rank": 36000,
+                    "percentile": 98.46
+                },
+                {
+                    "score": 610,
+                    "rank": 48000,
+                    "percentile": 97.94
+                },
+                {
+                    "score": 600,
+                    "rank": 63000,
+                    "percentile": 97.30
+                },
+                {
+                    "score": 590,
+                    "rank": 80000,
+                    "percentile": 96.57
+                },
+                {
+                    "score": 580,
+                    "rank": 100000,
+                    "percentile": 95.71
+                },
+                {
+                    "score": 570,
+                    "rank": 125000,
+                    "percentile": 94.64
+                },
+                {
+                    "score": 560,
+                    "rank": 153000,
+                    "percentile": 93.44
+                },
+                {
+                    "score": 550,
+                    "rank": 185000,
+                    "percentile": 92.07
+                },
+                {
+                    "score": 540,
+                    "rank": 220000,
+                    "percentile": 90.57
+                },
+                {
+                    "score": 530,
+                    "rank": 260000,
+                    "percentile": 88.85
+                },
+                {
+                    "score": 520,
+                    "rank": 305000,
+                    "percentile": 86.92
+                },
+                {
+                    "score": 510,
+                    "rank": 355000,
+                    "percentile": 84.78
+                },
+                {
+                    "score": 500,
+                    "rank": 410000,
+                    "percentile": 82.42
+                },
+                {
+                    "score": 480,
+                    "rank": 530000,
+                    "percentile": 77.28
+                },
+                {
+                    "score": 460,
+                    "rank": 670000,
+                    "percentile": 71.28
+                },
+                {
+                    "score": 440,
+                    "rank": 820000,
+                    "percentile": 64.85
+                },
+                {
+                    "score": 420,
+                    "rank": 980000,
+                    "percentile": 58.00
+                },
+                {
+                    "score": 400,
+                    "rank": 1150000,
+                    "percentile": 50.71
+                },
+                {
+                    "score": 380,
+                    "rank": 1320000,
+                    "percentile": 43.42
+                },
+                {
+                    "score": 360,
+                    "rank": 1500000,
+                    "percentile": 35.71
+                },
+                {
+                    "score": 340,
+                    "rank": 1680000,
+                    "percentile": 28.00
+                },
+                {
+                    "score": 320,
+                    "rank": 1860000,
+                    "percentile": 20.28
+                },
+                {
+                    "score": 300,
+                    "rank": 2000000,
+                    "percentile": 14.28
+                },
+                {
+                    "score": 250,
+                    "rank": 2150000,
+                    "percentile": 7.85
+                },
+                {
+                    "score": 200,
+                    "rank": 2250000,
+                    "percentile": 3.57
+                },
+                {
+                    "score": 162,
+                    "rank": 2333162,
+                    "percentile": 0.01
+                }
+            ],
+            "stateQuota": {
+                "UP": {
+                    "seats": 11800,
+                    "generalCutoff": 575,
+                    "obcCutoff": 545,
+                    "scCutoff": 395,
+                    "stCutoff": 345
+                },
+                "MH": {
+                    "seats": 10200,
+                    "generalCutoff": 585,
+                    "obcCutoff": 555,
+                    "scCutoff": 415,
+                    "stCutoff": 365
+                },
+                "RJ": {
+                    "seats": 8000,
+                    "generalCutoff": 570,
+                    "obcCutoff": 540,
+                    "scCutoff": 390,
+                    "stCutoff": 340
+                },
+                "KA": {
+                    "seats": 8800,
+                    "generalCutoff": 595,
+                    "obcCutoff": 565,
+                    "scCutoff": 425,
+                    "stCutoff": 375
+                },
+                "TN": {
+                    "seats": 9400,
+                    "generalCutoff": 590,
+                    "obcCutoff": 560,
+                    "scCutoff": 420,
+                    "stCutoff": 370
+                },
+                "GJ": {
+                    "seats": 7100,
+                    "generalCutoff": 580,
+                    "obcCutoff": 550,
+                    "scCutoff": 405,
+                    "stCutoff": 355
+                },
+                "MP": {
+                    "seats": 6800,
+                    "generalCutoff": 567,
+                    "obcCutoff": 537,
+                    "scCutoff": 387,
+                    "stCutoff": 337
+                },
+                "KL": {
+                    "seats": 4000,
+                    "generalCutoff": 600,
+                    "obcCutoff": 570,
+                    "scCutoff": 430,
+                    "stCutoff": 380
+                },
+                "WB": {
+                    "seats": 6400,
+                    "generalCutoff": 573,
+                    "obcCutoff": 543,
+                    "scCutoff": 393,
+                    "stCutoff": 343
+                },
+                "DL": {
+                    "seats": 2000,
+                    "generalCutoff": 610,
+                    "obcCutoff": 580,
+                    "scCutoff": 440,
+                    "stCutoff": 390
+                }
+            }
+        },
+        "2023": {
+            "totalRegistrations": 2058820,
+            "candidatesAppeared": 2013357,
+            "qualifiedCandidates": 1145976,
+            "totalSeats": 102480,
+            "maxMarks": 720,
+            "cutoffs": {
+                "general": {
+                    "percentile": 50,
+                    "minMarks": 137,
+                    "maxMarks": 720
+                },
+                "obc": {
+                    "percentile": 40,
+                    "minMarks": 107,
+                    "maxMarks": 136
+                },
+                "sc": {
+                    "percentile": 40,
+                    "minMarks": 107,
+                    "maxMarks": 136
+                },
+                "st": {
+                    "percentile": 40,
+                    "minMarks": 107,
+                    "maxMarks": 136
+                }
+            }
+        }
+    },
+    "examInfo": {
+        "name": "National Eligibility cum Entrance Test (NEET UG)",
+        "conductedBy": "National Testing Agency (NTA)",
+        "mode": "Pen and Paper",
+        "duration": "3 hours 20 minutes",
+        "totalQuestions": 200,
+        "attemptableQuestions": 180,
+        "subjects": [
+            "Physics",
+            "Chemistry",
+            "Biology (Botany + Zoology)"
+        ],
+        "markingScheme": {
+            "correct": 4,
+            "incorrect": -1,
+            "unattempted": 0
+        },
+        "quotaTypes": [
+            "AIQ (All India Quota - 15%)",
+            "State Quota (85%)",
+            "Central/Deemed Universities",
+            "AFMC",
+            "ESIC",
+            "AIIMS",
+            "JIPMER"
+        ]
+    }
+}
