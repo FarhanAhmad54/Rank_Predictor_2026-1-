@@ -322,12 +322,17 @@ app.listen(PORT, () => {
 ╚═══════════════════════════════════════════════════════════╝
     `);
 
-    // Initialize the auto-update scheduler
-    try {
-        scheduler.initScheduler();
-        console.log('[Server] ✅ Auto-update scheduler initialized');
-    } catch (error) {
-        console.error('[Server] ❌ Failed to initialize scheduler:', error.message);
+    // Initialize the auto-update scheduler (only in non-serverless environments)
+    // Vercel/serverless doesn't support long-running cron jobs
+    if (!process.env.VERCEL && !process.env.AWS_LAMBDA_FUNCTION_NAME) {
+        try {
+            scheduler.initScheduler();
+            console.log('[Server] ✅ Auto-update scheduler initialized');
+        } catch (error) {
+            console.error('[Server] ❌ Failed to initialize scheduler:', error.message);
+        }
+    } else {
+        console.log('[Server] ℹ️ Running in serverless mode - scheduler disabled');
     }
 });
 
