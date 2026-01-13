@@ -10,7 +10,7 @@ const scheduler = require('./utils/scheduler');
 const dataUpdater = require('./utils/dataUpdater');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8650;
 
 // ===========================================
 // SECURITY MIDDLEWARE
@@ -32,7 +32,7 @@ app.use(helmet({
 app.use(cors({
     origin: process.env.NODE_ENV === 'production'
         ? ['https://yourdomain.com']
-        : ['http://localhost:3000', 'http://127.0.0.1:3000'],
+        : ['http://localhost:8650', 'http://127.0.0.1:8650'],
     methods: ['GET', 'POST'],
     allowedHeaders: ['Content-Type'],
     credentials: true
